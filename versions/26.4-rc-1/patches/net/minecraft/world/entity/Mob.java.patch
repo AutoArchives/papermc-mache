@@ -1,0 +1,13 @@
+--- a/net/minecraft/world/entity/Mob.java
++++ b/net/minecraft/world/entity/Mob.java
+@@ -808,8 +_,8 @@
+         }
+ 
+         double sd = Math.sqrt(xd * xd + zd * zd);
+-        float yRotD = (float)(Mth.atan2(zd, xd) * 180.0F / (float)Math.PI) - 90.0F;
+-        float xRotD = (float)(-(Mth.atan2(yd, sd) * 180.0F / (float)Math.PI));
++        float yRotD = (float)(Mth.atan2(zd, xd) * (180.0F / (float)Math.PI)) - 90.0F;
++        float xRotD = (float)(-(Mth.atan2(yd, sd) * (180.0F / (float)Math.PI)));
+         this.setXRot(this.rotlerp(this.getXRot(), xRotD, xMax));
+         this.setYRot(this.rotlerp(this.getYRot(), yRotD, yMax));
+     }

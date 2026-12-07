@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/entity/ambient/Bat.java
++++ b/net/minecraft/world/entity/ambient/Bat.java
+@@ -171,7 +_,7 @@
+                 (Math.signum(dx) * 0.5 - movement.x) * 0.1F, (Math.signum(dy) * 0.7F - movement.y) * 0.1F, (Math.signum(dz) * 0.5 - movement.z) * 0.1F
+             );
+             this.setDeltaMovement(newMovement);
+-            float yRotD = (float)(Mth.atan2(newMovement.z, newMovement.x) * 180.0F / (float)Math.PI) - 90.0F;
++            float yRotD = (float)(Mth.atan2(newMovement.z, newMovement.x) * (180.0F / (float)Math.PI)) - 90.0F;
+             float rotDiff = Mth.wrapDegrees(yRotD - this.getYRot());
+             this.zza = 0.5F;
+             this.setYRot(this.getYRot() + rotDiff);

@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/entity/boss/enderdragon/phases/DragonStrafePlayerPhase.java
++++ b/net/minecraft/world/entity/boss/enderdragon/phases/DragonStrafePlayerPhase.java
+@@ -57,7 +_,7 @@
+                     Vec3 aim = new Vec3(this.attackTarget.getX() - this.dragon.getX(), 0.0, this.attackTarget.getZ() - this.dragon.getZ()).normalize();
+                     Vec3 dir = new Vec3(Mth.sin(this.dragon.getYRot() * Mth.DEG_TO_RAD), 0.0, -Mth.cos(this.dragon.getYRot() * Mth.DEG_TO_RAD)).normalize();
+                     float dot = (float)dir.dot(aim);
+-                    float angleDegs = (float)(Math.acos(dot) * 180.0F / (float)Math.PI);
++                    float angleDegs = (float)(Math.acos(dot) * (180.0F / (float)Math.PI));
+                     angleDegs += 0.5F;
+                     if (this.fireballCharge >= 5 && angleDegs >= 0.0F && angleDegs < 10.0F) {
+                         double d = 1.0;

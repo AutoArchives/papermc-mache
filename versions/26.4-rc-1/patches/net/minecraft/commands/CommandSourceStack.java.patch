@@ -1,0 +1,13 @@
+--- a/net/minecraft/commands/CommandSourceStack.java
++++ b/net/minecraft/commands/CommandSourceStack.java
+@@ -337,8 +_,8 @@
+         double yd = pos.y - from.y;
+         double zd = pos.z - from.z;
+         double sd = Math.sqrt(xd * xd + zd * zd);
+-        float xRot = Mth.wrapDegrees((float)(-(Mth.atan2(yd, sd) * 180.0F / (float)Math.PI)));
+-        float yRot = Mth.wrapDegrees((float)(Mth.atan2(zd, xd) * 180.0F / (float)Math.PI) - 90.0F);
++        float xRot = Mth.wrapDegrees((float)(-(Mth.atan2(yd, sd) * (180.0F / (float)Math.PI))));
++        float yRot = Mth.wrapDegrees((float)(Mth.atan2(zd, xd) * (180.0F / (float)Math.PI)) - 90.0F);
+         return this.withRotation(new Vec2(xRot, yRot));
+     }
+ 

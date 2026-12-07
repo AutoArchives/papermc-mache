@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/entity/monster/zombie/Drowned.java
++++ b/net/minecraft/world/entity/monster/zombie/Drowned.java
+@@ -492,7 +_,7 @@
+                 double zd = this.wantedZ - this.mob.getZ();
+                 double dd = Math.sqrt(xd * xd + yd * yd + zd * zd);
+                 yd /= dd;
+-                float yRotD = (float)(Mth.atan2(zd, xd) * 180.0F / (float)Math.PI) - 90.0F;
++                float yRotD = (float)(Mth.atan2(zd, xd) * (180.0F / (float)Math.PI)) - 90.0F;
+                 this.mob.setYRot(this.rotlerp(this.mob.getYRot(), yRotD, 90.0F));
+                 this.mob.yBodyRot = this.mob.getYRot();
+                 float targetSpeed = (float)(this.speedModifier * this.mob.getAttributeValue(Attributes.MOVEMENT_SPEED));

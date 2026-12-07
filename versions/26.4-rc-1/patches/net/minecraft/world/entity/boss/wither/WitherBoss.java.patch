@@ -1,0 +1,13 @@
+--- a/net/minecraft/world/entity/boss/wither/WitherBoss.java
++++ b/net/minecraft/world/entity/boss/wither/WitherBoss.java
+@@ -200,8 +_,8 @@
+                 double yd = entity.getEyeY() - hy;
+                 double zd = entity.getZ() - hz;
+                 double sd = Math.sqrt(xd * xd + zd * zd);
+-                float yRotD = (float)(Mth.atan2(zd, xd) * 180.0F / (float)Math.PI) - 90.0F;
+-                float xRotD = (float)(-(Mth.atan2(yd, sd) * 180.0F / (float)Math.PI));
++                float yRotD = (float)(Mth.atan2(zd, xd) * (180.0F / (float)Math.PI)) - 90.0F;
++                float xRotD = (float)(-(Mth.atan2(yd, sd) * (180.0F / (float)Math.PI)));
+                 this.xRotHeads[i] = this.rotlerp(this.xRotHeads[i], xRotD, 40.0F);
+                 this.yRotHeads[i] = this.rotlerp(this.yRotHeads[i], yRotD, 10.0F);
+             } else {

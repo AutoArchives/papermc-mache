@@ -1,0 +1,24 @@
+--- a/net/minecraft/world/entity/projectile/Projectile.java
++++ b/net/minecraft/world/entity/projectile/Projectile.java
+@@ -172,8 +_,8 @@
+         this.setDeltaMovement(movement);
+         this.needsSync = true;
+         double sd = movement.horizontalDistance();
+-        this.setYRot((float)(Mth.atan2(movement.x, movement.z) * 180.0F / (float)Math.PI));
+-        this.setXRot((float)(Mth.atan2(movement.y, sd) * 180.0F / (float)Math.PI));
++        this.setYRot((float)(Mth.atan2(movement.x, movement.z) * (180.0F / (float)Math.PI)));
++        this.setXRot((float)(Mth.atan2(movement.y, sd) * (180.0F / (float)Math.PI)));
+         this.yRotO = this.getYRot();
+         this.xRotO = this.getXRot();
+     }
+@@ -410,8 +_,8 @@
+     protected void updateRotation() {
+         Vec3 movement = this.getDeltaMovement();
+         double sd = movement.horizontalDistance();
+-        this.setXRot(lerpRotation(this.xRotO, (float)(Mth.atan2(movement.y, sd) * 180.0F / (float)Math.PI)));
+-        this.setYRot(lerpRotation(this.yRotO, (float)(Mth.atan2(movement.x, movement.z) * 180.0F / (float)Math.PI)));
++        this.setXRot(lerpRotation(this.xRotO, (float)(Mth.atan2(movement.y, sd) * (180.0F / (float)Math.PI))));
++        this.setYRot(lerpRotation(this.yRotO, (float)(Mth.atan2(movement.x, movement.z) * (180.0F / (float)Math.PI))));
+     }
+ 
+     protected static float lerpRotation(float rotO, final float rot) {

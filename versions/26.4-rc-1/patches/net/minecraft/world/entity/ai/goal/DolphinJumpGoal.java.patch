@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/entity/ai/goal/DolphinJumpGoal.java
++++ b/net/minecraft/world/entity/ai/goal/DolphinJumpGoal.java
+@@ -93,7 +_,7 @@
+             this.dolphin.setXRot(Mth.rotLerp(0.2F, this.dolphin.getXRot(), 0.0F));
+         } else if (movement.length() > 1.0E-5F) {
+             double horizontalDistance = movement.horizontalDistance();
+-            double rotation = Math.atan2(-movement.y, horizontalDistance) * 180.0F / (float)Math.PI;
++            double rotation = Math.atan2(-movement.y, horizontalDistance) * (180.0F / (float)Math.PI);
+             this.dolphin.setXRot((float)rotation);
+         }
+     }

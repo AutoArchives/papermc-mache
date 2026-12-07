@@ -1,0 +1,13 @@
+--- a/net/minecraft/world/entity/projectile/FishingHook.java
++++ b/net/minecraft/world/entity/projectile/FishingHook.java
+@@ -103,8 +_,8 @@
+             0.6 / dist + this.random.triangle(0.5, 0.0103365)
+         );
+         this.setDeltaMovement(newMovement);
+-        this.setYRot((float)(Mth.atan2(newMovement.x, newMovement.z) * 180.0F / (float)Math.PI));
+-        this.setXRot((float)(Mth.atan2(newMovement.y, newMovement.horizontalDistance()) * 180.0F / (float)Math.PI));
++        this.setYRot((float)(Mth.atan2(newMovement.x, newMovement.z) * (180.0F / (float)Math.PI)));
++        this.setXRot((float)(Mth.atan2(newMovement.y, newMovement.horizontalDistance()) * (180.0F / (float)Math.PI)));
+         this.yRotO = this.getYRot();
+         this.xRotO = this.getXRot();
+     }

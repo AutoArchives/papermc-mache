@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/level/block/entity/SignBlockEntity.java
++++ b/net/minecraft/world/level/block/entity/SignBlockEntity.java
+@@ -66,7 +_,7 @@
+             double xd = player.getX() - (this.getBlockPos().getX() + signPositionOffset.x);
+             double zd = player.getZ() - (this.getBlockPos().getZ() + signPositionOffset.z);
+             float signYRot = sign.getYRotationDegrees(this.getBlockState());
+-            float playerYRot = (float)(Mth.atan2(zd, xd) * 180.0F / (float)Math.PI) - 90.0F;
++            float playerYRot = (float)(Mth.atan2(zd, xd) * (180.0F / (float)Math.PI)) - 90.0F;
+             return Mth.degreesDifferenceAbs(signYRot, playerYRot) <= 90.0F ? SignTextSlot.FRONT : SignTextSlot.BACK;
+         } else {
+             return SignTextSlot.FRONT;

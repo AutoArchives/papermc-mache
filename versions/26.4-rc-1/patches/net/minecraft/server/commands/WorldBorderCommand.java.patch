@@ -1,0 +1,11 @@
+--- a/net/minecraft/server/commands/WorldBorderCommand.java
++++ b/net/minecraft/server/commands/WorldBorderCommand.java
+@@ -29,7 +_,7 @@
+         Component.translatable("commands.worldborder.set.failed.small")
+     );
+     private static final SimpleCommandExceptionType ERROR_TOO_BIG = new SimpleCommandExceptionType(
+-        Component.translatable("commands.worldborder.set.failed.big", 5.999997E7F)
++        Component.translatable("commands.worldborder.set.failed.big", (double)5.999997E7F)
+     );
+     private static final SimpleCommandExceptionType ERROR_TOO_FAR_OUT = new SimpleCommandExceptionType(
+         Component.translatable("commands.worldborder.set.failed.far", 2.9999984E7)

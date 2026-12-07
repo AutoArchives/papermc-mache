@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/entity/monster/Phantom.java
++++ b/net/minecraft/world/entity/monster/Phantom.java
+@@ -414,7 +_,7 @@
+                     this.speed = Mth.approach(this.speed, 0.2F, 0.025F);
+                 }
+ 
+-                float xRotD = (float)(-(Mth.atan2(-tdy, sd) * 180.0F / (float)Math.PI));
++                float xRotD = (float)(-(Mth.atan2(-tdy, sd) * (180.0F / (float)Math.PI)));
+                 Phantom.this.setXRot(xRotD);
+                 float moveAngle = Phantom.this.getYRot() + 90.0F;
+                 double txd = this.speed * Mth.cos(moveAngle * Mth.DEG_TO_RAD) * Math.abs(tdx / sd2);

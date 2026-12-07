@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/entity/animal/turtle/Turtle.java
++++ b/net/minecraft/world/entity/animal/turtle/Turtle.java
+@@ -512,7 +_,7 @@
+                     this.mob.setSpeed(0.0F);
+                 } else {
+                     yd /= dd;
+-                    float yRotD = (float)(Mth.atan2(zd, xd) * 180.0F / (float)Math.PI) - 90.0F;
++                    float yRotD = (float)(Mth.atan2(zd, xd) * (180.0F / (float)Math.PI)) - 90.0F;
+                     this.mob.setYRot(this.rotlerp(this.mob.getYRot(), yRotD, 90.0F));
+                     this.mob.yBodyRot = this.mob.getYRot();
+                     float targetSpeed = (float)(this.speedModifier * this.mob.getAttributeValue(Attributes.MOVEMENT_SPEED));

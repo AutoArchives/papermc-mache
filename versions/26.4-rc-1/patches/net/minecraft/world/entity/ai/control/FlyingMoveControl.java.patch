@@ -1,0 +1,20 @@
+--- a/net/minecraft/world/entity/ai/control/FlyingMoveControl.java
++++ b/net/minecraft/world/entity/ai/control/FlyingMoveControl.java
+@@ -29,7 +_,7 @@
+                 return;
+             }
+ 
+-            float yRotD = (float)(Mth.atan2(zd, xd) * 180.0F / (float)Math.PI) - 90.0F;
++            float yRotD = (float)(Mth.atan2(zd, xd) * (180.0F / (float)Math.PI)) - 90.0F;
+             this.mob.setYRot(this.rotlerp(this.mob.getYRot(), yRotD, 90.0F));
+             float speed;
+             if (this.mob.onGround()) {
+@@ -41,7 +_,7 @@
+             this.mob.setSpeed(speed);
+             double sd = Math.sqrt(xd * xd + zd * zd);
+             if (Math.abs(yd) > 1.0E-5F || Math.abs(sd) > 1.0E-5F) {
+-                float xRotD = (float)(-(Mth.atan2(yd, sd) * 180.0F / (float)Math.PI));
++                float xRotD = (float)(-(Mth.atan2(yd, sd) * (180.0F / (float)Math.PI)));
+                 this.mob.setXRot(this.rotlerp(this.mob.getXRot(), xRotD, this.maxTurn));
+                 this.mob.setYya(yd > 0.0 ? speed : -speed);
+             }

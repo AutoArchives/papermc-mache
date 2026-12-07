@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/entity/monster/Shulker.java
++++ b/net/minecraft/world/entity/monster/Shulker.java
+@@ -714,7 +_,7 @@
+             float deltaForward = forward.dot(out);
+             return !(Math.abs(deltaRight) > 1.0E-5F) && !(Math.abs(deltaForward) > 1.0E-5F)
+                 ? Optional.empty()
+-                : Optional.of((float)(Mth.atan2(-deltaRight, deltaForward) * 180.0F / (float)Math.PI));
++                : Optional.of((float)(Mth.atan2(-deltaRight, deltaForward) * (180.0F / (float)Math.PI)));
+         }
+ 
+         @Override

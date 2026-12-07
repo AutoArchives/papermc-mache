@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/entity/animal/fox/Fox.java
++++ b/net/minecraft/world/entity/animal/fox/Fox.java
+@@ -1214,7 +_,7 @@
+                     double biasedY = movement.y * upwardsBias;
+                     double len = Math.sqrt(direction * direction + biasedY * biasedY);
+                     if (len > 1.0E-5F) {
+-                        double rotation = Math.signum(-biasedY) * Math.acos(direction / len) * 180.0F / (float)Math.PI;
++                        double rotation = Math.signum(-biasedY) * Math.acos(direction / len) * (180.0F / (float)Math.PI);
+                         Fox.this.setXRot((float)rotation);
+                     }
+                 }

@@ -1,0 +1,13 @@
+--- a/net/minecraft/world/entity/projectile/ProjectileUtil.java
++++ b/net/minecraft/world/entity/projectile/ProjectileUtil.java
+@@ -257,8 +_,8 @@
+         Vec3 movement = projectile.getDeltaMovement();
+         if (movement.lengthSqr() != 0.0) {
+             double sd = movement.horizontalDistance();
+-            projectile.setYRot((float)(Mth.atan2(movement.z, movement.x) * 180.0F / (float)Math.PI) + 90.0F);
+-            projectile.setXRot((float)(Mth.atan2(sd, movement.y) * 180.0F / (float)Math.PI) - 90.0F);
++            projectile.setYRot((float)(Mth.atan2(movement.z, movement.x) * (180.0F / (float)Math.PI)) + 90.0F);
++            projectile.setXRot((float)(Mth.atan2(sd, movement.y) * (180.0F / (float)Math.PI)) - 90.0F);
+ 
+             while (projectile.getXRot() - projectile.xRotO < -180.0F) {
+                 projectile.xRotO -= 360.0F;

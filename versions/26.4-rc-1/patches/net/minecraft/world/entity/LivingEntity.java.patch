@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/entity/LivingEntity.java
++++ b/net/minecraft/world/entity/LivingEntity.java
+@@ -3858,7 +_,7 @@
+                     return new Vec3(above.getX() + 0.5, above.getY() + 0.1, above.getZ() + 0.5);
+                 });
+                 Vec3 lookDirection = Vec3.atBottomCenterOf(bedPosition).subtract(standUp).normalize();
+-                float yaw = (float)Mth.wrapDegrees(Mth.atan2(lookDirection.z, lookDirection.x) * 180.0F / (float)Math.PI - 90.0);
++                float yaw = (float)Mth.wrapDegrees(Mth.atan2(lookDirection.z, lookDirection.x) * (180.0F / (float)Math.PI) - 90.0);
+                 this.setPos(standUp.x, standUp.y, standUp.z);
+                 this.setYRot(yaw);
+                 this.setXRot(0.0F);

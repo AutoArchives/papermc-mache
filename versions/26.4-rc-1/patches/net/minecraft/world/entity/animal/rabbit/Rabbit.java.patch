@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/entity/animal/rabbit/Rabbit.java
++++ b/net/minecraft/world/entity/animal/rabbit/Rabbit.java
+@@ -256,7 +_,7 @@
+     }
+ 
+     private void facePoint(final double faceX, final double faceZ) {
+-        this.setYRot((float)(Mth.atan2(faceZ - this.getZ(), faceX - this.getX()) * 180.0F / (float)Math.PI) - 90.0F);
++        this.setYRot((float)(Mth.atan2(faceZ - this.getZ(), faceX - this.getX()) * (180.0F / (float)Math.PI)) - 90.0F);
+     }
+ 
+     private void enableJumpControl() {

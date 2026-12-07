@@ -1,0 +1,11 @@
+--- a/net/minecraft/util/Ease.java
++++ b/net/minecraft/util/Ease.java
+@@ -151,7 +_,7 @@
+             return 1.0F;
+         }
+ 
+-        double sin = Math.sin((20.0 * x - 11.125) * (float) Math.PI * 4.0F / 9.0F);
++        double sin = Math.sin((20.0 * x - 11.125) * ((float) Math.PI * 4.0F / 9.0F));
+         return x < 0.5F ? (float)(-(Math.pow(2.0, 20.0 * x - 10.0) * sin) / 2.0) : (float)(Math.pow(2.0, -20.0 * x + 10.0) * sin / 2.0 + 1.0);
+     }
+ 

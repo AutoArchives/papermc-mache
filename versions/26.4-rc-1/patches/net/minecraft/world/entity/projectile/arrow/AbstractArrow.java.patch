@@ -1,0 +1,18 @@
+--- a/net/minecraft/world/entity/projectile/arrow/AbstractArrow.java
++++ b/net/minecraft/world/entity/projectile/arrow/AbstractArrow.java
+@@ -239,12 +_,12 @@
+ 
+             float yRot;
+             if (!physicsEnabled) {
+-                yRot = (float)(Mth.atan2(-movement.x, -movement.z) * 180.0F / (float)Math.PI);
++                yRot = (float)(Mth.atan2(-movement.x, -movement.z) * (180.0F / (float)Math.PI));
+             } else {
+-                yRot = (float)(Mth.atan2(movement.x, movement.z) * 180.0F / (float)Math.PI);
++                yRot = (float)(Mth.atan2(movement.x, movement.z) * (180.0F / (float)Math.PI));
+             }
+ 
+-            float xRot = (float)(Mth.atan2(movement.y, movement.horizontalDistance()) * 180.0F / (float)Math.PI);
++            float xRot = (float)(Mth.atan2(movement.y, movement.horizontalDistance()) * (180.0F / (float)Math.PI));
+             this.setXRot(lerpRotation(this.getXRot(), xRot));
+             this.setYRot(lerpRotation(this.getYRot(), yRot));
+             this.checkLeftOwner();

@@ -1,0 +1,11 @@
+--- a/net/minecraft/world/entity/monster/Guardian.java
++++ b/net/minecraft/world/entity/monster/Guardian.java
+@@ -451,7 +_,7 @@
+                 double xd = delta.x / length;
+                 double yd = delta.y / length;
+                 double zd = delta.z / length;
+-                float yRotD = (float)(Mth.atan2(delta.z, delta.x) * 180.0F / (float)Math.PI) - 90.0F;
++                float yRotD = (float)(Mth.atan2(delta.z, delta.x) * (180.0F / (float)Math.PI)) - 90.0F;
+                 this.mob.setYRot(this.rotlerp(this.mob.getYRot(), yRotD, 90.0F));
+                 this.mob.yBodyRot = this.mob.getYRot();
+                 float targetSpeed = (float)(this.speedModifier * this.mob.getAttributeValue(Attributes.MOVEMENT_SPEED));
