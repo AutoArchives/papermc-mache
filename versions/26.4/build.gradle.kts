@@ -6,7 +6,7 @@ plugins {
 
 val generateReportsProperty = providers.gradleProperty("generateReports")
 mache {
-    minecraftVersion = "26.4-rc-2"
+    minecraftVersion = "26.4"
     minecraftJarType = MinecraftJarType.SERVER
 
     val args = mutableListOf(
